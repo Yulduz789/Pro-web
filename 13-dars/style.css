@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.header img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.name {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    border: 2px solid white;
+    padding: 25px 45px;
+    color: white;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+.name h1 {
+    font-size: 40px;
+}
+
+.name h3 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.navbar {
+    position: absolute;
+    bottom: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    background-color: #eee;
+}
+
+.navbar a {
+    padding: 16px 24px;
+    color: black;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: #ccc;
+}
+.portfolio {
+    max-width: 900px;
+    margin: 100px auto 60px;
+    padding: 20px;
+}
+
+.portfolio h2,
+.contact h2 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 35px;
+    letter-spacing: 4px;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.contact {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    background-color: #f1f1f1;
+}
+
+.contact p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font: inherit;
+}
+
+.contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact button {
+    padding: 14px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #555;
+}
+
+footer {
+    padding: 35px;
+    background-color: #ddd;
+    text-align: center;
+}
+
+
+ (max-width: 600px) {
+    .name {
+        padding: 12px 18px;
+        letter-spacing: 2px;
+    }
+
+    .name h1 {
+        font-size: 23px;
+    }
+
+    .name h3 {
+        font-size: 12px;
+        margin-top: 8px;
+    }
+
+    .navbar a {
+        padding: 12px 15px;
+    }
+
+    .portfolio {
+        margin-top: 60px;
+    }
+}

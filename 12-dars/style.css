@@ -1,0 +1,30 @@
+.sliders{
+    margin: 100px auto;
+   width: 0;
+   transform:rotateX(-5deg) ;
+}
+.sliders div{
+    height: 200px;
+    width: 150px;
+    background-image:url(./photographer.jpg);
+    position: absolute;
+}
+.sliders div:nth-child(1){
+    transform: translateZ(300px);
+}
+.sliders div:nth-child(5){
+    transform: translateZ(-300px);
+}
+.sliders div:nth-child(3){
+    transform: rotateY(90deg)translateZ(300px);
+}
+.sliders div:nth-child(7){
+    transform:rotateY(90deg)translateZ(-300px) ;
+}
+.sliders div:nth-child(7){
+    transform:rotateY(90deg)translateZ(-300px) ;
+}
+
+
+
+

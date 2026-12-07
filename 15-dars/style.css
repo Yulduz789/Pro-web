@@ -1,0 +1,18 @@
+.fig{
+    width: 300px;
+    height: 100px;
+    border: ;
+    margin: 100px auto;
+    position: relative;
+    tr
+}
+.back, .front{
+    position: absolute;
+    width: 300px;
+    height: 100px;
+    background-color: chocolate;
+    border: ;
+}
+.top, .bottom{
+
+}

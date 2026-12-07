@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 100%;
+    height: 250px;
+}
+.shakl1{
+    background-image: radial-gradient( circle  45deg white 4px blue 5px white 10px blue 11px white 15px blue 22px white 34px blue 40px white 46px blue 52px white 58px);
+}
+.shakl2{
+    background-color: conic-gradient( yellow 45deg, red 45deg 90deg, yellow 90deg 180deg, red 180deg 360deg  yellow 360deg 720deg red 720deg  );
+}
+.shakl3{
+    background-image: radial-gradient();
+}

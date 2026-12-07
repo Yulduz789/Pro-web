@@ -1,0 +1,124 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    border-radius: 15px;
+
+    animation: harakat 3s infinite alternate ease-in-out;
+}
+
+@keyframes harakat {
+    0% {
+        transform: translateX(0) rotate(0deg);
+        background: blue;
+    }
+
+    50% {
+        transform: translateX(150px) rotate(180deg);
+        background: red;
+    }
+
+    100% {
+        transform: translateX(300px) rotate(360deg);
+        background: lime;
+    }
+}
+.sakrash {
+    width: 100px;
+    height: 100px;
+    background: red;
+    animation: sakrash 2s infinite;
+}
+
+@keyframes sakrash {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-150px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+.aylanish{
+    width: 100px;
+    height: 100px;
+    background: blue;
+    animation: aylanish 3s infinite linear;
+}
+
+@keyframes aylanish {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+.kattalsh {
+    width: 100px;
+    height: 100px;
+    background: lime;
+    animation: kattalash 2s infinite alternate;
+}
+
+@keyframes kattalash {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.8);
+    }
+}
+.rang {
+    width: 100px;
+    height: 100px;
+    background: red;
+    animation: rang 4s infinite;
+}
+
+@keyframes rang {
+    0% {
+        background: red;
+    }
+
+    25% {
+        background: blue;
+    }
+
+    50% {
+        background: yellow;
+    }
+
+    75% {
+        background: lime;
+    }
+
+    100% {
+        background: red;
+    }
+}
+
+
+
+.yurish {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    animation: yurish 3s infinite alternate;
+}
+
+@keyframes yurish {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(300px);
+    }
+}

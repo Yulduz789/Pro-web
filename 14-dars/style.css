@@ -1,0 +1,111 @@
+.div1 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: top left;
+    transition: 1s;
+}
+
+.div1:hover {
+    transform: rotate(360deg);
+}
+.div2 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: top center;
+    transition: 1s;
+}
+
+.div2:hover {
+    transform: rotate(360deg);
+}
+.div3 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: top right;
+    transition: 1s;
+}
+
+.div3:hover {
+    transform: rotate(360deg);
+}
+.div4 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: left center;
+    transition: 1s;
+}
+
+.div4:hover {
+    transform: rotate(360deg);
+}
+.div5 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: center center;
+    transition: 1s;
+}
+
+.div5:hover {
+    transform: rotate(360deg);
+}
+.div6 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: right center;
+    transition: 1s;
+}
+
+.div6:hover {
+    transform: rotate(360deg);
+}
+.div7 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin:bottom left;
+    transition: 1s;
+}
+
+.div7:hover {
+    transform: rotate(360deg);
+}
+.div8 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin:bottom center;
+    transition: 1s;
+}
+
+.div8:hover {
+    transform: rotate(360deg);
+}
+.div9 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    transform-origin: right bottom;
+    transition: 1s;
+}
+
+.div9:hover {
+    transform: rotate(360deg);
+}
+.div1{
+    display: inline-block;
+}
+.div2{
+    display: inline-block;
+}
+.div3{
+    display: inline-block;
+}
+div{
+    background-color: aquamarine;
+}

@@ -1,0 +1,53 @@
+.box-shadow{
+    background-color: brown;
+    border: 1px dotted purple;
+    text-align: center;
+    text-shadow: 2px 3px  rgb(134, 128, 128);
+    width: 200px;
+    height: 100px;
+    box-shadow: inset 5px 5px 10px gray;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  
+}
+.border{
+    background-color: aquamarine;
+    border: 2px dotted black;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex
+}
+.text-shadow{
+color: red;
+text-shadow: 2px 2px 4px red;
+    background-color: white;
+    border: 2px double black;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex
+}
+.Box{
+    display: flex;
+    gap: 20px;
+}
+.Box-model{
+    background-color: aqua;
+    color: black;
+    text-shadow: 2px 3px 4px black;
+    box-shadow: 4px 4px 6px black;
+    border:2px double black;
+    width: 200px;
+    height: 400px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex
+
+}

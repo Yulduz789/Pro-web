@@ -1,0 +1,50 @@
+div{
+    width: 100%;
+    height: 100vh;
+    border:1px solid black;
+}
+.conic{
+    background-image:conic-gradient(from -63.5deg at 50% 25% green 0 25deg, cyan 25deg 102deg, aquamarine 102deg ,transparent 127deg),
+    conic-gradient(from 116.5deg at 50% 75% green 0 25deg, cyan 25deg 102deg, aquamarine 102deg ,transparent 127deg),
+    conic-gradient(from -153.5deg at 25% 50% green 0 25deg, cyan 25deg 102deg, aquamarine 102deg ,transparent 127deg),
+    conic-gradient(from -63.5deg at 75% 50% green 0 25deg, cyan 25deg 102deg, aquamarine 102deg ,transparent 127deg),
+    conic-gradient(from 26.5deg at 50% 25% green 0 25deg, cyan 25deg 102deg, aquamarine 102deg ,transparent 127deg,aqua ),;
+    background-size: 200px 200px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

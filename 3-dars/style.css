@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width:100vw ;
+    height:100vh ;
+    background-repeat: no-repeat;
+    background-position: center, bottom right,bottom left,top right,top left;
+    background-image: url(https://picsum.photos/900/500),url(https://picsum.photos/seed/picsum/600/400),url(https://picsum.photos/id/1/600/400),url(https://picsum.photos/seed/picsum/600/400),url(https://picsum.photos/id/1/600/400);
+    background-size: 700px;
+}

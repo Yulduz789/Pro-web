@@ -1,0 +1,13 @@
+html {
+    background:
+        conic-gradient(
+            #f10c49 atan(2),
+            #f6d86b 0 calc(180deg - atan(2)),
+            #f10c49 0 180deg,
+            #f6d86b 0 calc(180deg + atan(2)),
+            #f10c49 0 calc(360deg - atan(2)),
+            #f6d86b 0
+        );
+
+    background-size: 152px 76px;
+}

@@ -1,0 +1,21 @@
+div h1{
+    color: bisque;
+}
+div ~ p{
+    background-color: aqua;
+    color: bisque;
+    width: 200px;
+    height: 100px;
+}
+div > p{
+    background-color: aqua;
+    color: bisque;
+    width: 200px;
+    height: 100px;
+}
+div + p{
+   background-color: aqua;
+    color: bisque; 
+    width: 200px;
+    height: 100px;
+}

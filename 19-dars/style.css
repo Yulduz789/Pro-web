@@ -1,0 +1,22 @@
+.loding div{
+    transform:rotateZ(calc(12deg * var (--i)));
+
+}
+.lodin div ::before{
+  width: 150px;
+  height: 150px;
+}
+.loading{
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: white;
+}
+:root{
+  --first-color:aqua;
+  --second-color:pink;
+  
+}
